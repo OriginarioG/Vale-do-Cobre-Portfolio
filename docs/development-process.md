@@ -14,7 +14,7 @@ Development work progressed from checking the rig and equipment to checking the 
 
 ## Human direction and AI assistance
 
-Klebereson Silva Aragão directs the project and makes its scope and acceptance decisions. The project notes specifically record the developer's choice of the playable V2 variant and review of the menu, model comparison, playable lab, control response, and candidate appearance.
+Kleberson Silva Aragão directs the project and makes its scope and acceptance decisions. The project notes specifically record the developer's choice of the playable V2 variant and review of the menu, model comparison, playable lab, control response, and candidate appearance.
 
 Codex and AI tools support implementation, problem solving, documentation, and tests under human direction and validation. The records establish project-level AI assistance. Individual authorship and the origin of specific changes require review before an excerpt or individual contribution is attributed. Tool and asset provenance is covered in the [credits](../CREDITS.md).
 

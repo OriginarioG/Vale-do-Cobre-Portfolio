@@ -35,7 +35,7 @@ Each `SlimeConfig` can provide its own model, animation mappings, expression tex
 
 ## 5. Developer Contributions
 
-Klebereson Silva Aragão directs the project and reviewed the playable lab. The level design records describe the placement of species habitats, the safe approach, and the mixed encounter. Attribution for individual enemy assets, tuning changes, and code requires further review.
+Kleberson Silva Aragão directs the project and reviewed the playable lab. The level design records describe the placement of species habitats, the safe approach, and the mixed encounter. Attribution for individual enemy assets, tuning changes, and code requires further review.
 
 ## 6. AI-Assisted Contributions
 

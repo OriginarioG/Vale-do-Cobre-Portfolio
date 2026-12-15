@@ -29,7 +29,7 @@ Damage had to follow the visible blade as Ivo moved, changed stance, and fought 
 
 ## 5. Developer Contributions
 
-Klebereson Silva Aragão directs the project. The integration records identify his choice of the playable V2 model, and the checkpoint records describe his review of the playable lab and control response. The available records support those decisions and review activities at the project level.
+Kleberson Silva Aragão directs the project. The integration records identify his choice of the playable V2 model, and the checkpoint records describe his review of the playable lab and control response. The available records support those decisions and review activities at the project level.
 
 ## 6. AI-Assisted Contributions
 

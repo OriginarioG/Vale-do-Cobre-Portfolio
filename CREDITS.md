@@ -2,11 +2,11 @@
 
 ## Project direction
 
-Klebereson Silva Aragão (GitHub `OriginarioG`, Brazil) leads the independent development of Vale do Cobre. The v0.4.8 checkpoint records his selection of the playable Ivo V2 variant and his review of the menu, visual comparison, playable lab, control response and character appearance.
+Kleberson Silva Aragão (GitHub `OriginarioG`, Brazil) leads the independent development of Vale do Cobre. The v0.4.8 checkpoint records his selection of the playable Ivo V2 variant and his review of the menu, visual comparison, playable lab, control response and character appearance.
 
 ## Promotional cover
 
-**Vale do Cobre promotional cover.** AI-assisted concept art illustrating the game's future art direction. The image's embedded Content Credentials identify ChatGPT (OpenAI) as the creation tool. Klebereson Silva Aragão approved the cover for the portfolio in his role as project lead. Any source materials, additional contributors, and applicable publication terms still require confirmation. [Promotional cover](media/concept-art/vale-do-cobre-cover.png)
+**Vale do Cobre promotional cover.** AI-assisted concept art illustrating the game's future art direction. The image's embedded Content Credentials identify ChatGPT (OpenAI) as the creation tool. Kleberson Silva Aragão approved the cover for the portfolio in his role as project lead. Any source materials, additional contributors, and applicable publication terms still require confirmation. [Promotional cover](media/concept-art/vale-do-cobre-cover.png)
 
 ## Tools and production workflow
 

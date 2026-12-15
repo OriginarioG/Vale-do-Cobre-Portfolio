@@ -26,7 +26,7 @@ Preserve the controller, collision setup and animation timing across model choic
 
 ## 5. Developer Contributions
 
-The integration record credits Klebereson Silva Aragão with choosing the playable V2 variant. The checkpoint records his confirmation of menu navigation, model comparison, the playable lab, control response and the chosen model's appearance. The continuation records a preserved pre-refinement checkpoint and identifies the V1 start option as the in-build comparison path.
+The integration record credits Kleberson Silva Aragão with choosing the playable V2 variant. The checkpoint records his confirmation of menu navigation, model comparison, the playable lab, control response and the chosen model's appearance. The continuation records a preserved pre-refinement checkpoint and identifies the V1 start option as the in-build comparison path.
 
 ## 6. AI-Assisted Contributions
 

@@ -8,13 +8,13 @@
 
 ## Project Overview
 
-Vale do Cobre is an independent third-person 3D action-adventure in development by Klebereson Silva Aragão. As Ivo, the player explores the Praça da Fundição (Foundry Square) and the paths beyond it, talks to Nara, practices sword combat, and encounters slimes in the clearing and mine.
+Vale do Cobre is an independent third-person 3D action-adventure in development by Kleberson Silva Aragão. As Ivo, the player explores the Praça da Fundição (Foundry Square) and the paths beyond it, talks to Nara, practices sword combat, and encounters slimes in the clearing and mine.
 
 ## Current Development Status
 
 **v0.4.8 — Um Novo Ivo** lets players start the adventure with either the original Ivo or the revised Ivo V2. The game keeps that choice as Ivo moves between Foundry Square, Copper Glade, and Forgotten Mine. A playable lab supports movement and combat testing, and a visual lab supports model comparison. [Character integration case study](case-studies/character-integration.md)
 
-**Developer decisions and review.** Klebereson Silva Aragão selected the playable Ivo V2 model and reviewed the start menu, model comparison, playable lab, control response, and the selected model's appearance.
+**Developer decisions and review.** Kleberson Silva Aragão selected the playable Ivo V2 model and reviewed the start menu, model comparison, playable lab, control response, and the selected model's appearance.
 
 ## Gameplay Features
 
@@ -81,7 +81,7 @@ The [roadmap](ROADMAP.md) covers completed prototype work, active refinements, a
 
 ## Author
 
-**Klebereson Silva Aragão** · GitHub `OriginarioG` · Brazil
+**Kleberson Silva Aragão** · GitHub `OriginarioG` · Brazil
 
 Vale do Cobre is a personal development, learning, and portfolio project. The case studies focus on gameplay programming, technical design, game and level design, prototyping, and QA.
 
